@@ -1,5 +1,5 @@
 # PeakGo 调试通道清单（tools/publish-update.sh 生成，勿手改）
-versionCode=24
+versionCode=25
 versionName=2.1.1
 apk=peakgo-debug.apk
-sha256=16159bd047d8ec0b76c3d9fb46abb10b6d1e4dfd7675c8e136ccbb9509152734
+sha256=ca9cd707fbba4748a0e0e5a21cd922f58f70197d25789c803b6c338e7a327bdb
